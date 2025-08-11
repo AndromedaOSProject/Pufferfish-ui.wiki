@@ -1,2 +1,2 @@
-# Pufferfish Wiki
+# Welcome to the Pufferfish Wiki
 Coming soon (WIP)
